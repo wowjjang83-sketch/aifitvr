@@ -14,13 +14,13 @@
 <link rel="alternate" hreflang="ko" href="https://wowjjang83-sketch.github.io/aifitvr/">
 <link rel="alternate" hreflang="en" href="https://wowjjang83-sketch.github.io/aifitvr/en/">
 <link rel="icon" href="assets/icon.png">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body>
-<header class="wrap">
-  <div class="brand"><img src="assets/icon.png" width="256" height="256" alt="">AI피트니스VR</div>
-  <a href="en/" lang="en" hreflang="en">English</a>
-</header>
+<header id="top"><div class="wrap bar">
+  <a class="brand" href="#top"><img src="assets/icon.png" width="256" height="256" alt=""><span>AI피트니스VR</span></a>
+  <nav><a href="#training">훈련</a><a href="#race">경쟁</a><a href="#info">앱 정보</a><a href="en/" lang="en" hreflang="en">English</a></nav>
+</div></header>
 <main class="wrap">
   <div class="intro">
     <h1>내 몸에 맞춰 짜 주는 복싱 코스</h1>
@@ -29,7 +29,7 @@
   </div>
   <div class="film"><video controls playsinline preload="none" poster="assets/poster.webp" aria-label="AI피트니스VR 예고편" width="1280" height="720"><source src="assets/trailer.mp4" type="video/mp4"></video></div>
   <p class="note">예고편과 화면 속 수치는 예시예요. 개발 중인 화면이라 출시 버전과 조금 다를 수 있어요.</p>
-  <section class="row">
+  <section class="row" id="training">
     <img src="assets/plan.webp" width="1600" height="1104" loading="lazy" alt="오늘의 다이어트코스와 진행 상황이 보이는 첫 화면">
     <div><h2>오늘 할 운동을 짜 줘요</h2><p>키와 몸무게, 목표, 오늘의 컨디션을 알려 주면 미트치기와 리듬 복싱으로 오늘 코스를 짜고 앞으로의 일정까지 잡아 줘요. 끝나고 얼마나 힘들었는지 알려 주면 다음 운동의 강도가 바뀌어요.</p></div>
   </section>
@@ -41,7 +41,7 @@
     <img src="assets/rhythm.webp" width="1600" height="900" loading="lazy" alt="빨간 글러브 앞으로 스트레이트 노트가 날아오는 화면">
     <div><h2>음악이 다음 펀치를 알려 줘요</h2><p>잽, 스트레이트, 훅, 어퍼 노트가 음악에 맞춰 점점 빠르게 날아와요. 난이도는 네 단계이고, 좋아하는 곡을 10곡까지 담아 이어서 할 수 있어요.</p></div>
   </section>
-  <section class="pairs">
+  <section class="pairs" id="race">
     <h2>가상 상대와 점수를 겨뤄요</h2>
     <div class="pair">
       <figure><img src="assets/race.webp" width="1200" height="675" loading="lazy" alt="링 위에서 가상 상대와 점수를 겨루는 화면"><figcaption><b>일반 경쟁</b><br>솜씨가 다른 상대를 골라 같은 곡으로 겨뤄요.</figcaption></figure>
@@ -53,7 +53,7 @@
     <li><h3>캠페인 20스테이지</h3><p>리듬 복싱과 미트치기를 10스테이지씩 깨며 별을 모아요.</p></li>
     <li><h3>기록과 배지</h3><p>하루, 한 주, 한 달의 운동을 그래프로 보고 배지를 키워요.</p></li>
   </ul>
-  <section class="info">
+  <section class="info" id="info">
     <h2>앱 정보</h2>
     <dl>
       <div><dt>기기</dt><dd>Meta Quest 3, Quest 3S</dd></div>
